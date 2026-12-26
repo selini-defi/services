@@ -79,7 +79,7 @@ That's why it's recommended to run tests with the provided `just` commands.
 
 ### Flaky Tests
 
-In case a test is flaky and only fails **sometimes** in CI you can use the [`run-flaky-test`](.github/workflows/pull-request.yaml) github action to test your fix with the CI to get confidence that the fix that works locally also works in CI.
+In case a test is flaky and only fails **sometimes** in CI you can use the [`run-flaky-test`](.github/workflows/pull-request.yaml) GitHub Action to test your fix with the CI to get confidence that the fix that works locally also works in CI.
 
 ### Postgres
 
